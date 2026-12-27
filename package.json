@@ -1,0 +1,21 @@
+{
+  "name": "switchyard-lite",
+  "version": "0.1.0",
+  "description": "A minimal local model router for pi: a policy table picks which registered model handles routine work versus task orchestration.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/switchyard-lite.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
